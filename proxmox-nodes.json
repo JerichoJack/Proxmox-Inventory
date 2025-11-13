@@ -1,0 +1,6 @@
+[
+  { "name": "Node1", "ip": "192.168.1.100", "user": "root", "password": "changeme1" },
+  { "name": "Node2", "ip": "192.168.1.101", "user": "root", "password": "changeme2" },
+  { "name": "Node3", "ip": "192.168.1.102", "user": "root", "password": "changeme3" },
+  { "name": "Node4", "ip": "192.168.1.103", "user": "root", "password": "changeme4" }
+]
